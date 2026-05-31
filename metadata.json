@@ -1,0 +1,6 @@
+{
+  "name": "PriceWise AI",
+  "description": "AI-powered product price comparison tool across Amazon, Flipkart, Walmart, and eBay with intelligent analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
